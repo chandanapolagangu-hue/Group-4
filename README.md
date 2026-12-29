@@ -1,2 +1,2 @@
-#Pegs
-DAA Case Study
+DAA CASE STUDY PROJECT
+GAME : PEGS
