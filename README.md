@@ -1,7 +1,8 @@
 DAA CASE STUDY PROJECT
 
 Pegs (Peg Solitaire) as a Graph
-The game
+
+Working of the game
 
 A peg jumps over a neighbouring peg (horizontally or vertically) into an empty hole. The jumped peg is removed. The goal is to leave exactly one peg.
 
